@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStat — Indonesia in Numbers</title>
+<meta name="description" content="Indonesia's key statistics in one place: population, economy, prices, jobs, poverty and provinces. Every figure sourced, every year shown.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e4f4a'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='%23f2b544' font-family='Georgia,serif'%3EN%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">◈</span>
+    <span class="brand-name">NusaStat</span>
+    <span class="brand-sub">Indonesia in Numbers</span>
+  </a>
+  <nav class="mainnav" aria-label="Sections">
+    <a href="#/" data-nav="overview">Overview</a>
+    <a href="#/population" data-nav="population">Population</a>
+    <a href="#/economy" data-nav="economy">Economy</a>
+    <a href="#/prices" data-nav="prices">Prices</a>
+    <a href="#/employment" data-nav="employment">Employment</a>
+    <a href="#/poverty" data-nav="poverty">Poverty</a>
+    <a href="#/regions" data-nav="regions">Regions</a>
+    <a href="#/sources" data-nav="sources">Sources</a>
+  </nav>
+</header>
+<main id="app" aria-live="polite">
+  <noscript><p style="padding:1rem">NusaStat needs JavaScript to draw its charts and tables.
+  Every figure is still listed in <code>app/data.js</code>.</p></noscript>
+</main>
+<footer class="sitefoot">
+  <p><strong>NusaStat</strong> — an independent, original guide to Indonesia's official statistics. Not affiliated with BPS or any government body.</p>
+  <p>Every figure on this site names its source and year. Figures are rounded; see <a href="#/sources">Sources &amp; method</a> for the full list.</p>
+  <p>Data as published by 28 November 2025. Built as static files; works offline.</p>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
